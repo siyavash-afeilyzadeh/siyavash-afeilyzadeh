@@ -1,65 +1,119 @@
-## Hi there 👋 I'm **Siyavash Afeilyzadeh**.
+# Hi there 👋 I'm **Siyavash Afeilyzadeh**
 
-I've recently completed intensive courses in **Algorithms**, **Java SE**, and **Jakarta EE**, and I'm currently deepening my knowledge of the **Spring** ecosystem.  
+I'm a **Java Backend Developer** focused on designing and developing structured, maintainable, and business-oriented backend applications.
 
-You can reach me on [LinkedIn](https://www.linkedin.com/in/siyavash-afeilyzadeh-285b80123) or via email at [siyavash.afeilyzadeh@gmail.com](mailto:siyavash.afeilyzadeh@gmail.com).
+My work revolves around the Java ecosystem, particularly **Spring Boot**, **Jakarta EE**, persistence technologies, relational databases, and backend architecture.
 
-## 🛠️ Skills
+I enjoy translating business requirements into well-structured software systems, solving engineering challenges, and continuously improving software quality.
 
-**Core & Backend**  
-Java · Jakarta EE · Spring Framework · Spring Boot · Spring MVC · Spring Security
+You can connect with me on [LinkedIn](https://www.linkedin.com/in/siyavash-afeilyzadeh-285b80123) or reach me via [Email](mailto:siyavash.afeilyzadeh@gmail.com).
 
-**Persistence**  
-JPA · Hibernate · Spring Data JPA · JTA
+---
 
-**Web & API**  
-Servlets · RESTful APIs
+## 🛠️ Technical Skills
 
-**Tools**  
-Maven · Git · SQL
+### Core & Backend Development
+Java · Object-Oriented Programming · Jakarta EE · Spring Framework · Spring Boot · Spring MVC
 
-## 💼 What I Can Build
+### Persistence & Database
+JPA · Hibernate · Spring Data JPA · JTA · PostgreSQL · SQL
 
-With my current skills in **Java**, **Jakarta EE**, and the **Spring** ecosystem, I can develop the following types of systems:
+### Web & API Development
+Jakarta Servlets · RESTful APIs · HTTP
 
-### 🛒 Business Systems
-- E-commerce / Online Store backends  
-- Inventory & Warehouse Management systems  
-- Order Processing & Sales systems  
+### Tools & Technologies
+Maven · Git · Docker
 
-### 📅 Service Systems
-- Appointment & Scheduling platforms  
-- Ticket / Support systems  
-- Customer Service management tools  
+---
 
-### ⚙️ Automation & Internal Tools
-- Business process automation  
-- Internal management dashboards  
-- Workflow and notification systems  
+## 💻 Featured Projects
 
-### 🌐 Web Applications
-- RESTful backend services  
-- Multi-user web applications with role-based access  
-- Data-driven business applications
+### 🛒 BlackIncMegaStore
+**Enterprise E-Commerce Application**
 
-## 🌍 Background
+An enterprise-oriented e-commerce application built with Java and Jakarta EE, following a modular monolithic architecture.
 
-Regional Planning Expert with a Master’s degree and over three years of experience in **spatial analysis**, **GIS**, and **urban-regional studies**.  
-Proficient in **ArcGIS** and technical reporting, with certifications in **infrastructure risk** and **passive defense**.
+Key technical areas:
+- Layered application architecture
+- Domain-oriented business modules
+- Persistence and transaction management
+- User management and access control
+- Order, inventory, and delivery workflows
 
-## 🔄 The Shift
+**Technology Stack:** Java · Jakarta EE · Apache TomEE · Hibernate · PostgreSQL · Maven
 
-After years of solving problems within existing systems, I made a deliberate decision to step into the field I had always dreamed of — **software development**.  
-I no longer wanted to only solve problems; I wanted to **build the tools** that solve them.
+[View Repository](https://github.com/siyavash-afeilyzadeh/BlackIncMegaStore)
 
-## 🚀 Current Journey
+### 📊 BMI-Tracker
+**Java Desktop Application**
 
-I’ve completed intensive training in **Java EE (Jakarta)**, **Spring**, **JPA**, **Hibernate**, **Servlets**, and backend architecture, and I’m actively deepening my skills every day.  
+A Java desktop application demonstrating layered architecture and separation of concerns.
 
-My short-term goal is to become a solid **Full-Stack developer**, expand into multiple languages and technologies, and move into the **AI** space.  
-Long-term, I aim to be an effective member of high-impact teams that create meaningful tools and systems.
+Key technical areas:
+- Domain-driven application structure
+- Separation of Domain, Application, and Infrastructure layers
+- Repository pattern
+- Persistence abstraction
 
-## 💡 Passion
+**Technology Stack:** Java · JavaFX · Hibernate · H2 · Maven
 
-I genuinely enjoy the process of turning ideas into working software and the endless possibilities programming offers.  
-I’m here to **grow**, **contribute**, and **build**.
+[View Repository](https://github.com/siyavash-afeilyzadeh/BMI-Tracker)
+
+### ⚙️ WorkPulse
+**Workforce & Project Management System**
+
+A workforce and project management application currently under development, focused on managing employees, projects, phases, tasks, and operational workflows.
+
+Key technical areas:
+- Entity modeling and relational database design
+- Project and task management
+- Employee and user management
+- Application security and access control
+
+**Technology Stack:** Java · Spring Boot · Spring Data JPA · Hibernate · PostgreSQL
+
+---
+
+## 🌍 Professional Background
+
+I hold a Master's degree in **Regional Planning** and have over three years of professional experience in spatial analysis, GIS, and urban and regional studies.
+
+My previous experience strengthened my analytical thinking, problem-solving abilities, and understanding of complex systems.
+
+I have worked with tools such as ArcGIS and have experience in technical documentation and reporting.
+
+---
+
+## 🔄 From Regional Planning to Software Engineering
+
+My transition into software development was a deliberate decision driven by a long-standing interest in technology, engineering, and problem-solving.
+
+My background in regional planning taught me to analyze complex systems, understand relationships between components, and approach problems systematically.
+
+I now apply that analytical mindset to designing and developing software applications.
+
+---
+
+## 🎯 Professional Focus
+
+I'm currently focused on strengthening my expertise in:
+
+- Java Backend Engineering
+- Spring Boot and Jakarta EE
+- REST API Design and Development
+- Database Design and Persistence
+- Software Architecture and Design Patterns
+- Application Security
+- Testing and Software Quality
+
+My goal is to become a stronger backend engineer by building practical applications, understanding engineering trade-offs, and contributing to real-world software projects.
+
+---
+
+## 💡 Beyond Code
+
+I enjoy exploring software architecture, engineering principles, and the process of turning complex ideas into practical solutions.
+
+I'm always interested in learning, collaborating, exchanging technical ideas, and building meaningful software.
+
+**Let's connect and build something meaningful!** 🚀
